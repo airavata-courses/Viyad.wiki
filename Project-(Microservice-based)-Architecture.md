@@ -1,1 +1,1 @@
-[Architecture](https://user-images.githubusercontent.com/23609304/152914533-630ff4b1-31ac-489e-8dd0-c2c8ee775e22.jpg)
+![Architecture](https://user-images.githubusercontent.com/23609304/152914533-630ff4b1-31ac-489e-8dd0-c2c8ee775e22.jpg)
