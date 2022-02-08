@@ -1,0 +1,1 @@
+![Napkin Diagram](https://user-images.githubusercontent.com/23609304/152894581-5999d0a3-e901-4d81-9482-12929359b94e.jpg)
