@@ -8,4 +8,4 @@ Please follow the steps for each components as follows:
 
 [API Gateway](https://github.com/airavata-courses/Viyad/blob/release-api-gateway/README.md)
 
-[Data Fetch and Process Microservice] (https://github.com/airavata-courses/Viyad/blob/release-data/README.md)
+[Data Fetch and Process Microservice](https://github.com/airavata-courses/Viyad/blob/release-data/README.md)
