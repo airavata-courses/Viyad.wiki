@@ -1,6 +1,6 @@
 Please follow the steps for each components as follows:
 
-[Frontend Microservice](https://github.com/airavata-courses/Viyad/blob/release-data/README.md)
+[Frontend Microservice](https://github.com/airavata-courses/Viyad/tree/release-UI#readme)
 
 [Persistence Microservice](https://github.com/airavata-courses/Viyad/blob/release-persistence/README.md)
 
