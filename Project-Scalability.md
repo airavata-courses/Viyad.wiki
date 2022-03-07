@@ -17,7 +17,7 @@ Now, we need to test the project scalability. For that we are going to perform l
 * How many requests can you process per second
 * Improve the throughput
 
-## Understand fault tolerance:
+## Understand fault tolerance
 * Why system continues to run even with injected failures.
 * What is the impact on performance, compared to your previous load tests?
 
