@@ -1,0 +1,1 @@
+Now, we need to test the project scalability. For that we are going to perform load testing and spike testing using Apache JMeter.
