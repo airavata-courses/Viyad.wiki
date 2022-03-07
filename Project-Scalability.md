@@ -21,4 +21,4 @@ Now, we need to test the project scalability. For that we are going to perform l
 * Why system continues to run even with injected failures.
 * What is the impact on performance, compared to your previous load tests?
 
-# User experience and client-side performance
+## User experience and client-side performance
