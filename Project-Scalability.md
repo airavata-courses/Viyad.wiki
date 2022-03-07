@@ -2,18 +2,18 @@ Now, we need to test the project scalability. For that we are going to perform l
 
 Points to be covered:
 
-# Load test plan:
+# Load test plan
 * Hardware resource usage estimation
 * Number of users
 * Expected throughput at each microservice
 * Estimated usage of resources
 
-# Spike Testing:
+# Spike Testing
 * System’s capacity limits (at what load do you get significant failure rates).
 * Improvements that can demonstrate increased capacity.
 * Increase service instances from 3 per service to 5 instances per service for above two measurements for throughput and for failure rates.
 
-# Understanding load testing:
+# Understanding load testing
 * How many requests can you process per second
 * Improve the throughput
 
