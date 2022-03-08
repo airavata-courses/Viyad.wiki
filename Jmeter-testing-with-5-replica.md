@@ -1,4 +1,4 @@
-# Introduction:
+# Introduction
 Here we are taking only 1 instance for each microservice and running the whole application. We are accessing all microservices by api-gateway only.
 
 # Load test plan
