@@ -24,34 +24,33 @@ These numbers were causing failure with replica 3, but able to handled with repl
 ![tps](https://user-images.githubusercontent.com/23609304/157156710-cd84efd0-e97f-4b15-89bb-d20c78744757.jpeg)
 
 # Spike Testing
-## Number of users : 330
+## Number of users : 370
 * Thread Schedule
-![ThreadsDetails](https://user-images.githubusercontent.com/23609304/157152421-2067881b-cc19-4713-b8fc-b24cd609f8c0.png)
+![5](https://user-images.githubusercontent.com/23609304/157165380-b22972ba-c865-40de-a661-d62f6d2a0527.jpeg)
 * Expected throughput at each microservice
-![SummaryReport](https://user-images.githubusercontent.com/23609304/157152338-702ffb64-3c73-4077-8245-3a89af101dbd.png)
+![1](https://user-images.githubusercontent.com/23609304/157165209-cd922e62-2568-444a-b936-6b7f4cbb8ec3.jpeg)
 * Active threads over time
-![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157152355-f41c6cf4-4ec3-4cd4-8071-ced0b9d98ebe.png)
+![active2](https://user-images.githubusercontent.com/23609304/157165230-ff0d53ac-e95e-4976-85cf-a940f05a48cc.jpeg)
 * Response Times Over Time
-![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157152374-ff3d5e8e-2d40-46d7-aac3-08a9906cef7e.png)
+![response3](https://user-images.githubusercontent.com/23609304/157165245-04117532-988f-4373-bee8-e18425dfa51a.jpeg)
 * Transactions Per Second
-![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157152389-b98e281f-dd80-49b1-b14e-caf99079a606.png)
+![transactions4](https://user-images.githubusercontent.com/23609304/157165266-66e794f1-aca1-4519-968b-ad07d70ed600.jpeg)
 
-
-## Number of users : 1800
+## Number of users : 470
 * Thread Schedule
-![ThreadsDetails](https://user-images.githubusercontent.com/23609304/157154186-ffa3dbbe-2804-46e9-a684-a78bd9696b21.png)
+![thread](https://user-images.githubusercontent.com/23609304/157165587-89787caa-2c2b-436f-a984-7940dd177700.jpeg)
 * Expected throughput at each microservice
-![SummaryReport](https://user-images.githubusercontent.com/23609304/157154221-e89c5038-902f-4cc2-9515-11f90aaf5a69.png)
+![summ3](https://user-images.githubusercontent.com/23609304/157165603-71a402d0-d408-43a7-980b-0b39594c7f82.jpeg)
 * Active threads over time
-![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157154231-9e4c34c2-c600-4d51-a635-b2477464ae51.png)
+![active](https://user-images.githubusercontent.com/23609304/157165619-369d06fd-9577-486e-8659-bfec42c59195.jpeg)
 * Response Times Over Time
-![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157154244-fabfcdcc-f221-4da6-a378-88bad872f7b0.png)
+![response](https://user-images.githubusercontent.com/23609304/157165638-5e23b18b-baf7-402a-9116-9ae04a9e013c.jpeg)
 * Transactions Per Second
-![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157154261-178efcb1-c911-4e50-a0c0-f9d1efcc04e6.png)
+![transac](https://user-images.githubusercontent.com/23609304/157165649-b65ab055-478b-4648-8a03-afc5d9e94d96.jpeg)
 
 * System’s capacity limits (at what load do you get significant failure rates).
 If we increase the number of users and requests per user and found out that system is failing at 6750 request that is 15 requests per user for 450 users.
-If we talk about spike testing, system started failing at 1800 threads.
+If we talk about spike testing, system started failing at 470 threads.
 * Improvements that can demonstrate increased capacity.
 
 # Understand fault tolerance
