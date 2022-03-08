@@ -5,7 +5,7 @@ Here we are taking only 3 instance for each microservice and running the whole a
 ## Number of users : 350 * 12 (12 requests per user)
 These numbers were causing failure with replica 3, but able to handled with replica 5
 * Expected throughput at each microservice
-![SummaryReport](https://user-images.githubusercontent.com/23609304/157156154-196dfd04-0cd2-41a3-8209-f5c1f4a60e2c.png)
+![summaryreport](https://user-images.githubusercontent.com/23609304/157156996-d2bdc566-09c3-474f-9373-e8c1adcc3106.jpeg)
 * Active threads over time
 ![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157156206-817a5175-1802-4aba-b804-3bf2ea30d45c.png)
 * Response Times Over Time
