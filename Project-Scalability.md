@@ -22,3 +22,8 @@ Now, we need to test the project scalability. For that we are going to perform l
 * What is the impact on performance, compared to your previous load tests?
 
 ## User experience and client-side performance
+
+## Let's begin
+* Jmeter testing with [1 replica](https://github.com/airavata-courses/Viyad/wiki/Jmeter-testing-with-1-replica)
+* Jmeter testing with [3 replica](https://github.com/airavata-courses/Viyad/wiki/Jmeter-testing-with-3-replica)
+* Jmeter testing with [5 replica](https://github.com/airavata-courses/Viyad/wiki/Jmeter-testing-with-5-replica)
