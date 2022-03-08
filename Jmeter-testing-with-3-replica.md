@@ -1,7 +1,7 @@
 # Introduction
 Here we are taking only 3 instance for each microservice and running the whole application. We are accessing all microservices by api-gateway only. We are using jetstream2 instance named as "Instance Viyad". It has CPU total 16 cores and 60 GB RAM.
 
-# Load test plan
+# Load testing
 ## Number of users : 250 * 10 (10 requests per user, so 2500 requests)
 * Expected throughput at each microservice
 ![SummaryReport](https://user-images.githubusercontent.com/23609304/157146834-01fe3001-ab16-40a2-80ab-21768199a7c4.png)
