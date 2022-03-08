@@ -11,7 +11,15 @@ Here we are taking only 3 instance for each microservice and running the whole a
 ![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157148020-4d26be27-7864-40e3-b039-6c362d5047e6.png)
 * Transactions Per Second
 ![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157148423-af56138b-9438-4324-b471-2d649855aa6d.png)
-* Resource usage estimation
+* Number of user : 350 * 12
+* Expected throughput at each microservice
+![Summary Report](https://user-images.githubusercontent.com/23609304/157150056-e29b9879-397f-4dcd-b9dc-d6bd761fedaf.png)
+* Active threads over time
+![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157150069-26f10569-af79-4c98-9de6-ad121af98a9c.png)
+* Response Times Over Time
+![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157150088-5d38ae35-6904-4fd3-b7f7-91f236528bc8.png)
+* Transactions Per Second
+![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157150117-234f93d1-fd0c-47a6-9668-a4a26f97fe7d.png)
 
 # Spike Testing
 * System’s capacity limits (at what load do you get significant failure rates).
