@@ -49,11 +49,9 @@ Here we are taking only 3 instance for each microservice and running the whole a
 ![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157154261-178efcb1-c911-4e50-a0c0-f9d1efcc04e6.png)
 
 * System’s capacity limits (at what load do you get significant failure rates).
+If we increase the number of users and requests per user and found out that system is failing at 4200 request that is 12 requests per user for 350 users.
+If we talk about spike testing, system started failing at 1800 threads.
 * Improvements that can demonstrate increased capacity.
-
-# Understanding load testing
-* How many requests can you process per second
-* Improve the throughput
 
 # Understand fault tolerance
 * Why system continues to run even with injected failures.
