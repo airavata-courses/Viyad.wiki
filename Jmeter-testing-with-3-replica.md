@@ -23,9 +23,33 @@ Here we are taking only 3 instance for each microservice and running the whole a
 ![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157150117-234f93d1-fd0c-47a6-9668-a4a26f97fe7d.png)
 
 # Spike Testing
+## Number of users : 330
+* Thread Schedule
+![ThreadsDetails](https://user-images.githubusercontent.com/23609304/157152421-2067881b-cc19-4713-b8fc-b24cd609f8c0.png)
+* Expected throughput at each microservice
+![SummaryReport](https://user-images.githubusercontent.com/23609304/157152338-702ffb64-3c73-4077-8245-3a89af101dbd.png)
+* Active threads over time
+![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157152355-f41c6cf4-4ec3-4cd4-8071-ced0b9d98ebe.png)
+* Response Times Over Time
+![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157152374-ff3d5e8e-2d40-46d7-aac3-08a9906cef7e.png)
+* Transactions Per Second
+![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157152389-b98e281f-dd80-49b1-b14e-caf99079a606.png)
+
+
+## Number of users : 1800
+* Thread Schedule
+![ThreadsDetails](https://user-images.githubusercontent.com/23609304/157154186-ffa3dbbe-2804-46e9-a684-a78bd9696b21.png)
+* Expected throughput at each microservice
+![SummaryReport](https://user-images.githubusercontent.com/23609304/157154221-e89c5038-902f-4cc2-9515-11f90aaf5a69.png)
+* Active threads over time
+![ActiveThreadsOverTime](https://user-images.githubusercontent.com/23609304/157154231-9e4c34c2-c600-4d51-a635-b2477464ae51.png)
+* Response Times Over Time
+![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157154244-fabfcdcc-f221-4da6-a378-88bad872f7b0.png)
+* Transactions Per Second
+![ResponseTimesOverTime](https://user-images.githubusercontent.com/23609304/157154261-178efcb1-c911-4e50-a0c0-f9d1efcc04e6.png)
+
 * System’s capacity limits (at what load do you get significant failure rates).
 * Improvements that can demonstrate increased capacity.
-* Increase service instances from 3 per service to 5 instances per service for above two measurements for throughput and for failure rates.
 
 # Understanding load testing
 * How many requests can you process per second
