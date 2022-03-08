@@ -1,5 +1,5 @@
 # Introduction
-Here we are taking only 1 instance for each microservice and running the whole application. We are accessing all microservices by api-gateway only.
+Here we are taking only 1 instance for each microservice and running the whole application. We are accessing all microservices by api-gateway only. We are using jetstream2 instance named as "Instance Viyad". It has CPU total 16 cores and 60 GB RAM.
 
 # Load test plan
 * Hardware resource usage estimation
