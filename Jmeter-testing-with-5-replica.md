@@ -55,6 +55,9 @@ If we talk about spike testing, system started failing after 2000 threads.
 
 # Understand fault tolerance
 * Why system continues to run even with injected failures.
+Right now system was able to handle such number of requests due to kubernetes loadbalancer feature with such number of replicas. But to support at large scale, we need to implement, auto scaling which can live other instance if no one is available or all dead.
 * What is the impact on performance, compared to your previous load tests?
+We need to work to support more number of users, need to use message service so api-gateway does have much load and application can work much better.
 
 # User experience and client-side performance
+User can get frustrated if lots of user access at the same time. As it does not support good number of users. It should show proper message while services are are down and redirect to customer support.
