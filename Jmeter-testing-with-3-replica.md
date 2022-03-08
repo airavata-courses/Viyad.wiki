@@ -12,7 +12,7 @@ Here we are taking only 3 instance for each microservice and running the whole a
 * Transactions Per Second
 ![TransactionsPerSecond](https://user-images.githubusercontent.com/23609304/157148423-af56138b-9438-4324-b471-2d649855aa6d.png)
 
-## Number of user : 350 * 12
+## Number of users : 350 * 12
 * Expected throughput at each microservice
 ![Summary Report](https://user-images.githubusercontent.com/23609304/157150056-e29b9879-397f-4dcd-b9dc-d6bd761fedaf.png)
 * Active threads over time
