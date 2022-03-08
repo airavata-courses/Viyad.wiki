@@ -50,7 +50,7 @@ These numbers were causing failure with replica 3, but able to handled with repl
 
 * System’s capacity limits (at what load do you get significant failure rates).
 If we increase the number of users and requests per user and found out that system is failing at 6750 request that is 15 requests per user for 450 users.
-If we talk about spike testing, system started failing at 470 threads.
+If we talk about spike testing, system started failing after 2000 threads.
 * Improvements that can demonstrate increased capacity.
 
 # Understand fault tolerance
