@@ -1,4 +1,4 @@
-**Kubernetes Setup:**
+# Kubernetes Setup:
 
 We have used terraform and OpenStack CLI for creating the instances.
 Ansible playbooks is used to connect the instances and run it to setup kubernetes.
@@ -31,7 +31,7 @@ kubectl get all
 ```
 
 
-**CI-CD Setup**
+# CI-CD Setup
 
 We used Jenkins to integrate CI CD in our project.
 Following are the functionalities performed by Jenkins:
