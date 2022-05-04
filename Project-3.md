@@ -1,4 +1,4 @@
-# Kubernetes Setup:
+# Kubernetes Setup
 
 We have used terraform and OpenStack CLI for creating the instances.
 Ansible playbooks is used to connect the instances and run it to setup kubernetes.
