@@ -1,1 +1,26 @@
-.
+To learn and understand the performance of Custos, I started by requesting the tenant from https://dev.portal.usecustos.org/. Using Custos python SDK and set up custos clients.
+
+The following are some scenarios I would like to share:
+* Create Group
+
+Performed load testing the create group endpoint of custos using three different loads -
+1. 200 concurrent requests (threads)
+
+Graph results for 200 connection requests –
+
+![Create group 200](https://user-images.githubusercontent.com/23609304/167047528-36e81cb8-e8b6-49da-8380-622655ef4020.jpeg)
+
+2. 400 concurrent requests (threads)
+
+Graph results for 400 connection requests –
+
+![Create group 400](https://user-images.githubusercontent.com/23609304/167047730-f7ba7eba-59c0-47ac-8dd9-6eddd76d0348.jpeg)
+
+
+3. 600 concurrent requests (threads)
+
+Graph results for 600 connection requests –
+![create group 600](https://user-images.githubusercontent.com/23609304/167047739-99e7378d-0bb7-4359-a0da-23bd0390870c.jpeg)
+
+
+
