@@ -36,6 +36,7 @@ A few additional folders will be formed in the following steps, but they will al
 
 12. Deploy cert-manager
 
+```
     cd cert-manager
 
     kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.0/cert-manager.yaml
@@ -43,14 +44,18 @@ A few additional folders will be formed in the following steps, but they will al
     kubectl get all -n cert-manager
 
     kubectl apply -f issuer.yaml
+```
 
 13. All of the pods should be running at this point. If not, an error will occur, thus review the kubectl logs to troubleshoot the problem.
 14. Deploy keycloak
+```
     1. kubectl apply -f keycloak/pv.yaml
     2. kubectl apply -f keycloak/pv1.yaml
     3. kubectl apply -f keycloak/pv2.yaml
     4. helm install keycloak-db-postgresql bitnami/postgresql -f postgresql-values.yaml -n keycloak --version 10.12.3
+```
 15. Install OLM
+```
 
     kubectl create -f https://raw.githubusercontent.com/operator-framework/operator-lifecycle-manager/master/deploy/upstream/quickstart/crds.yaml
 
@@ -73,10 +78,13 @@ A few additional folders will be formed in the following steps, but they will al
     kubectl apply -f custos-keycloak.yaml -n keycloak
 
     kubectl apply -f ingress.yaml -n keycloak (Replace hostname in ingress.yaml)
+```
 16. Get the password by using following commands:
-
+```
     kubectl get secret credential-custos-keycloak -o yaml -n keycloak
+```
 17. Deploy Vault
+```
     sudo mkdir -P /hashicorp/consul/data
     chmod -R 777 /hashicorp
 
@@ -88,14 +96,14 @@ A few additional folders will be formed in the following steps, but they will al
      helm install consul hashicorp/consul --version 0.31.1 -n vault --values vault/consul-config.yaml
 
      helm install vault hashicorp/vault --namespace vault -f values.yaml --version 0.10.0
-
+```
 18. Deploy MySQL
-    
+ ```   
     kubectl apply -f custos/pv.yaml
     kubectl apply -f custos/pv1.yaml
     kubectl apply -f custos/pv2.yaml
     helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
-
+```
 19. Deploy custos
     Working on dependencies issues.
     
