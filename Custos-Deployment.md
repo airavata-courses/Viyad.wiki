@@ -16,7 +16,7 @@
 11. cd custos/deployment_files/
 
 On all the nodes
-
+```
 sudo mkdir /bitnami
 
 sudo mkdir /bitnami/mysql
@@ -30,7 +30,7 @@ sudo mkdir /hashicorp/consul
 sudo mkdir /hashicorp/consul/data
 
 chmod 777 -R /hashicorp
-
+```
 Make sure all permissions for hashicorp/consul/data directories are changed. 
 A few additional folders will be formed in the following steps, but they will all be created in the master node.
 
