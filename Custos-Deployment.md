@@ -1,5 +1,8 @@
 1. Create a project named: CustosDeploymentProject
 2. Create 4 instances
+<img width="798" alt="Screen Shot 2022-05-06 at 3 50 58 PM" src="https://user-images.githubusercontent.com/84322105/167218584-e12d4de7-7851-4d49-9da1-9ea3167baae9.png">
+<img width="1244" alt="Screen Shot 2022-05-06 at 5 21 21 PM" src="https://user-images.githubusercontent.com/84322105/167218589-4c62bbfb-fa54-42e8-999b-0191c2b5ef59.png">
+
 3. In one instance, install Rancher by following [this](https://github.com/airavata-courses/terra/wiki/Installing-Rancher---Step--1) link.
 4. Remember, you are working on Jetstream 1, so you need to run the following commands:
    a. sudo adduser <username>
