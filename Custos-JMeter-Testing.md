@@ -58,6 +58,7 @@ Graph results for 600 connection requests –
 ![register user 600](https://user-images.githubusercontent.com/23609304/167049190-2da3c4e7-163a-48e9-97b2-46b367017e99.jpeg)
 The average response time was around 75.62ms for each request with an overall throughput of 270.97 requests/min.
 
+The different number of threads shows how response time and overall throughput is getting affected due to load. But can handle min 600 requests and can extend beyond but response time will be compromised.
 
 
 
