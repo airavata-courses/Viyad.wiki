@@ -118,6 +118,8 @@ s shown below: <br/>
     helm install mysql bitnami/mysql -f values.yaml -n custos --version 8.8.8
 ```
 <img width="811" alt="Screen Shot 2022-05-06 at 5 53 37 PM" src="https://user-images.githubusercontent.com/84322105/167221214-ecb62779-bdb6-4bf2-bb7d-c92980347675.png">
+
+
 19. Deploy custos
     Clone Custos Repository <br/>
     First, we need to clone the custos repository
@@ -232,7 +234,7 @@ cd ~/custos/artifacts
 helm install cluster-management-core-service cluster-management-core-service-1.1.tgz -n keycloak
 ```
 
-20. Challenge Faced
+20. **Challenge Faced**
 
 Deployment of Custos on Jetstream2 was failing multiple times, hence we had to switch to Jetstream1 for deployment.
 
