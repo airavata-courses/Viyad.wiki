@@ -23,4 +23,31 @@ Graph results for 600 connection requests –
 ![create group 600](https://user-images.githubusercontent.com/23609304/167047739-99e7378d-0bb7-4359-a0da-23bd0390870c.jpeg)
 
 
+* Register User
+
+Performed load testing the create group endpoint of custos using three different loads -
+
+1. 200 concurrent requests (threads)
+
+Graph results for 200 connection requests –
+
+![register user200](https://user-images.githubusercontent.com/23609304/167049176-9de6d854-0d62-485e-91f2-baa3ffa0ef4f.jpeg)
+
+
+2. 400 concurrent requests (threads)
+
+Graph results for 400 connection requests –
+
+![register user 400](https://user-images.githubusercontent.com/23609304/167049184-75102b6a-f435-4269-a7fd-c2e5f5206448.jpeg)
+
+
+3. 600 concurrent requests (threads)
+
+Graph results for 600 connection requests –
+
+![register user 600](https://user-images.githubusercontent.com/23609304/167049190-2da3c4e7-163a-48e9-97b2-46b367017e99.jpeg)
+
+
+
+
 
